@@ -15,7 +15,7 @@ seed = Config.RANDOM_STATE
 np.random.seed(seed)
 random.seed(seed)
 
-
+#This is a  new linear SVC instance for each branch, to avoid issues with partial fitting and class imbalance in branches.
 def _new_linear():
     return LinearSVC(
         C=Config.LINEAR_SVC_C,
